@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { DEFAULT_COLUMNS, DEFAULT_LABELS, type Card, type Column, type Label, type BoardState } from '../index';
+import { DEFAULT_COLUMNS, DEFAULT_LABELS } from '../index';
 
 describe('types and defaults', () => {
   it('DEFAULT_COLUMNS has 3 columns in order', () => {
